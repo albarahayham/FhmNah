@@ -1,0 +1,278 @@
+/* auth.css — English LTR version, refined */
+:root {
+    --card-bg: rgba(255, 255, 255, 0.06);
+    --glass-border: rgba(255, 255, 255, 0.08);
+    --accent: #ffb86b;
+    --accent-dark: #e6a64a;
+    --muted: rgba(255, 255, 255, 0.75);
+    --success: #3ddc84;
+    --danger: #ff6b6b;
+    --glass-blur: 8px;
+}
+/* reset & base */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family:
+        "Open Sans",
+        system-ui,
+        -apple-system,
+        "Segoe UI",
+        Roboto,
+        Arial;
+}
+html,
+body {
+    height: 100%;
+}
+body {
+    direction: ltr;
+    background: linear-gradient(180deg, #071024 0%, #030512 100%);
+    color: var(--light-color);
+    min-height: 100vh;
+    padding-top: 110px;
+    transition: padding-top 0.4s ease;
+}
+
+.auth-page {
+    min-height: calc(100vh - 120px);
+    background: linear-gradient(
+        180deg,
+        rgba(255, 255, 255, 0.01),
+        rgba(255, 255, 255, 0)
+    );
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.auth-card {
+    width: 920px;
+    max-width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 420px;
+    gap: 1.6rem;
+    border-radius: 16px;
+    padding: 2.2rem;
+    background: linear-gradient(
+        135deg,
+        rgba(255, 255, 255, 0.02),
+        rgba(0, 0, 0, 0.1)
+    );
+    box-shadow: 0 18px 50px rgba(3, 6, 23, 0.6);
+    border: 1px solid var(--glass-border);
+    backdrop-filter: blur(var(--glass-blur));
+    align-items: center;
+}
+
+.auth-brand {
+    padding: 1rem 2rem;
+    color: var(--muted);
+    text-align: center;
+}
+.auth-logo {
+    width: 84px;
+    height: auto;
+    border-radius: 10px;
+    display: block;
+    margin: 5px auto;
+    margin-bottom: 1rem;
+}
+.auth-brand h1 {
+    margin: 0 0 0.4rem 0;
+    color: #fff;
+    font-size: 1.4rem;
+}
+.auth-brand .sub {
+    margin: 0;
+    opacity: 0.9;
+}
+
+.auth-form {
+    padding: 0.4rem 0.6rem;
+}
+.field {
+    margin-bottom: 1rem;
+}
+.field label {
+    display: block;
+    font-size: 0.95rem;
+    margin-bottom: 0.45rem;
+    color: rgba(255, 255, 255, 0.88);
+    text-align: left;
+}
+.input-group {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    background: rgba(255, 255, 255, 0.02);
+    border-radius: 10px;
+    padding: 5px;
+    margin: 0 0 0 -12px;
+    border: 1px solid rgba(255, 255, 255, 0.03);
+}
+.input-icon {
+    width: 36px;
+    text-align: center;
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 1.05rem;
+}
+.input-group input {
+    flex: 1;
+    border: none;
+    background: transparent;
+    color: #fff;
+    padding: 0.5rem 0.4rem;
+    font-size: 1rem;
+    outline: none;
+    text-align: left;
+}
+.btn-pass-toggle {
+    background: none;
+    border: none;
+    padding: 0.3rem;
+    cursor: pointer;
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 1rem;
+    border-radius: 6px;
+}
+.btn-pass-toggle:focus {
+    outline: 2px solid rgba(255, 184, 107, 0.25);
+}
+.field-error {
+    color: var(--danger);
+    font-size: 0.9rem;
+    margin-top: 0.35rem;
+    min-height: 1.1em;
+    text-align: left;
+}
+.password-hint small {
+    color: rgba(255, 255, 255, 0.75);
+    font-size: 0.85rem;
+    display: block;
+    text-align: left;
+    margin-top: 0.35rem;
+}
+.form-actions {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 0.6rem 0;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+.remember {
+    color: rgba(255, 255, 255, 0.9);
+    font-size: 0.95rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+.forgot {
+    color: rgba(255, 255, 255, 0.9);
+    text-decoration: none;
+    font-size: 0.95rem;
+}
+.forgot:hover {
+    text-decoration: underline;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    justify-content: center;
+    padding: 14px;
+    margin: 0 -5px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    font-weight: 700;
+    font-size: 1rem;
+}
+.btn.primary {
+    background: linear-gradient(90deg, var(--accent), var(--accent-dark));
+    color: #0b1220;
+    width: 100%;
+    box-shadow: 0 12px 30px rgba(227, 162, 76, 0.14);
+}
+.btn.primary:hover {
+    transform: translateY(-3px);
+}
+.btn.social {
+    width: 48%;
+    padding: 0.5rem;
+    border-radius: 8px;
+    font-weight: 600;
+    background: rgba(255, 255, 255, 0.03);
+    color: #fff;
+}
+.btn.social .fab {
+    margin-right: 0.5rem;
+}
+
+.divider {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    margin: 1rem 0;
+    color: rgba(255, 255, 255, 0.7);
+    font-weight: 700;
+}
+.divider span {
+    background: rgba(255, 255, 255, 0.03);
+    padding: 0.35rem 0.9rem;
+    border-radius: 999px;
+}
+
+.small.muted {
+    color: rgba(255, 255, 255, 0.75);
+    margin-top: 1rem;
+    text-align: center;
+}
+.small.muted a {
+    color: var(--accent);
+    text-decoration: none;
+    font-weight: 700;
+}
+
+@media (max-width: 900px) {
+    .auth-page {
+        padding: 1.2rem 1rem;
+    }
+    .auth-card {
+        grid-template-columns: 1fr;
+        padding: 1.2rem;
+        gap: 1rem;
+    }
+    .auth-brand {
+        order: -1;
+        text-align: center;
+        padding: 0;
+    }
+    .auth-form {
+        padding: 0;
+    }
+    .btn.social {
+        width: 100%;
+    }
+}
+
+.input-group:focus-within {
+    box-shadow: 0 8px 30px rgba(14, 30, 80, 0.18);
+    border-color: rgba(255, 255, 255, 0.08);
+}
+.field-success {
+    color: var(--success);
+    font-size: 0.95rem;
+}
+.auth-card {
+    transform: translateY(0);
+    transition:
+        transform 450ms cubic-bezier(0.2, 0.9, 0.2, 1),
+        box-shadow 350ms;
+}
+.auth-card:hover {
+    transform: translateY(-6px);
+}

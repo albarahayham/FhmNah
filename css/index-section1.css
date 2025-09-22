@@ -1,0 +1,239 @@
+/*-----------------------------*/
+/*main top part*/
+.section1 {
+    height: 900px;
+    width: 100%;
+    margin: 0;
+    background: radial-gradient(
+            circle at 10% 20%,
+            rgba(8, 154, 246, 0.15) 0%,
+            transparent 40%
+        ),
+        radial-gradient(
+            circle at 80% 80%,
+            rgba(255, 184, 107, 0.15) 0%,
+            transparent 40%
+        );
+
+    display: flex;
+    flex-direction: column;
+}
+.holly-quraan-div {
+    margin: 30px auto;
+    width: fit-content;
+    height: 200px;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    text-align: center;
+}
+
+.holly-quraan {
+    font-weight: 700;
+    font-size: 50px;
+    border: none;
+    border-radius: 20px;
+    box-shadow: 0 0 10px 1px rgba(125, 127, 152, 0.6);
+}
+.bsm {
+    font-weight: 700;
+    font-size: 30px;
+    border: none;
+    border-radius: 20px;
+    box-shadow: 0 0 10px 1px rgba(125, 127, 152, 0.6);
+}
+.sdk {
+    font-weight: 700;
+    font-size: 15px;
+}
+
+.main-top-part-div {
+    margin-bottom: 100px;
+    width: 100%;
+    height: 485px;
+    display: flex;
+}
+
+.top-text-div {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 50%;
+    padding: 20px;
+}
+
+.top-text-div .top-text1 {
+    font-family: "Open Sans", sans-serif;
+    font-weight: 700;
+    font-size: 42px;
+    position: relative;
+    top: -100px;
+}
+
+.top-text-div .top-text2 {
+    font-family: "Open Sans", sans-serif;
+    text-transform: uppercase;
+    font-weight: 700;
+    font-size: 25px;
+    position: relative;
+    top: -100px;
+}
+
+.top-text-div .explore {
+    text-decoration: none;
+    font-size: 35px;
+    font-weight: 700;
+    color: var(--text-color);
+    margin: 0 auto;
+    padding: 15px;
+    background: var(--accent-dark);
+    box-shadow: 0 0 5px 1px var(--accent);
+    border-radius: 20px;
+    position: relative;
+    top: -50px;
+    transition: all 0.6s;
+}
+
+.top-text-div .explore:hover {
+    transform: translateY(-4.5px) scale(1);
+    box-shadow: 0 0 10px 1px gold;
+}
+
+.top-text-div .top-text1 .fhm {
+    color: var(--accent);
+    border: none;
+    margin: 5px 0;
+    padding-left: 3px;
+    padding-right: 3px;
+    border-radius: 20px;
+    box-shadow: 0 0 10px 1px rgba(108, 113, 173, 0.6);
+    background: transparent;
+}
+.top-text-div .top-text1 .nah {
+    color: rgb(8, 154, 246);
+    border: none;
+    margin: 5px 0;
+    padding-left: 3px;
+    padding-right: 3px;
+    border-radius: 20px;
+    box-shadow: 0 0 10px 1px rgba(108, 113, 173, 0.6);
+    background: transparent;
+}
+
+.top-text-div .top-text1 .dots {
+    letter-spacing: -9px;
+    padding: 0;
+    margin: 0;
+    font-size: 100px;
+}
+.top-text-div .top-text1 .dot1 {
+    color: rgba(213, 61, 215, 0.6);
+}
+.top-text-div .top-text1 .dot2 {
+    color: rgb(77, 203, 236);
+}
+.top-text-div .top-text1 .dot3 {
+    color: gold;
+}
+
+.top-text-div .top-text1 .Fhm {
+    color: var(--accent-dark);
+}
+.top-text-div .top-text1 .Nah {
+    color: var(--primary-2);
+}
+
+.video-div {
+    width: 50%;
+    height: 100%;
+    text-align: center;
+}
+
+/* .video-div .video{
+  border-radius: 1000px;
+  height: 650px;
+} */
+
+.video {
+    width: 80%;
+    height: 80%;
+    position: relative;
+    top: 100px;
+}
+/*-------------------------*/
+
+@media (max-width: 900px) {
+    .section1 {
+        display: flex;
+        height: 700px;
+        flex-direction: column;
+        justify-content: space-between;
+        margin: 0;
+    }
+
+    .main-top-part-div {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        margin: auto;
+    }
+
+    .holly-quraan-div {
+        width: 100%;
+        margin: 0;
+        padding: 20px;
+        justify-content: flex-start;
+        align-items: center;
+    }
+
+    .holly-quraan-div .holly-quraan {
+        margin: 5px 0;
+        padding: 10px;
+        font-weight: 700;
+        font-size: 20px;
+    }
+
+    .holly-quraan-div .bsm {
+        padding: 10px;
+        font-weight: 700;
+        font-size: 10px;
+    }
+
+    .top-text-div {
+        width: 100%;
+        height: 50%;
+        position: relative;
+    }
+
+    .top-text-div .top-text1 {
+        font-family: "Open Sans", sans-serif;
+        font-weight: 600;
+        font-size: 25px;
+        top: -40px;
+    }
+
+    .top-text-div .top-text2 {
+        font-family: "Open Sans", sans-serif;
+        font-weight: 600;
+        padding-top: 5px;
+        font-size: 15px;
+        top: -40px;
+    }
+
+    .top-text-div .explore {
+        font-weight: 600;
+        font-size: 15px;
+        top: -20px;
+    }
+
+    .video-div {
+        width: 100%;
+        height: 50%;
+    }
+
+    .video-div .video {
+        position: static;
+        height: 100%;
+    }
+}

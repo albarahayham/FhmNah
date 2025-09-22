@@ -1,0 +1,671 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>FhmNah - Courses</title>
+        <link
+            rel="stylesheet"
+            href="https://unpkg.com/swiper@8/swiper-bundle.min.css"
+        />
+
+        <link
+            rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+        />
+
+        <link
+            href="https://fonts.googleapis.com/css2?family=Jost:wght@400;600;700;800&display=swap"
+            rel="stylesheet"
+        />
+
+        <link
+            rel="shortcut icon"
+            href="images/logo.png"
+            type="image/x-icon"
+        />
+        <!-- Fonts for clear table typography -->
+        <link
+            href="https://fonts.googleapis.com/css2?family=Jost:wght@400;600;700;800&display=swap"
+            rel="stylesheet"
+        />
+        <link rel="stylesheet" href="css/courses-table.css" />
+
+        <link rel="stylesheet" href="css/style.css" />
+        <link rel="stylesheet" href="css/courses.css" />
+        <link rel="stylesheet" href="css/courses-section2.css" />
+    </head>
+
+    <body>
+        <!--------🔴header start🔴------------->
+        <header id="header">
+            <nav class="navbar" role="navigation" aria-label="Main navigation">
+                <div class="logo-div">
+                    <a class="nav-link" href="index.html">
+                        <img
+                            class="logo-image"
+                            src="images/logo.png"
+                            height="40"
+                            alt="FhmNah Logo"
+                        />
+                        <span class="Fhm">Fhm</span><span class="Nah">Nah</span>
+                    </a>
+                </div>
+
+                <div class="ul-div" aria-hidden="true">
+                    <ul class="nav-ul">
+                        <li class="nav-ul-item">
+                            <a class="nav-link" href="index.html">Home</a>
+                        </li>
+                        <!-- server-side (or static) -->
+                        <li class="nav-ul-item">
+                            <a
+                                class="nav-link active"
+                                href="/index.html"
+                                aria-current="page"
+                                >Courses</a
+                            >
+                        </li>
+
+                        <li class="nav-ul-item">
+                            <a class="nav-link" href="#footer">About</a>
+                        </li>
+                        <li class="nav-ul-item">
+                            <a class="nav-link" href="contact.html">Contact</a>
+                        </li>
+                        <li class="nav-ul-item">
+                            <a class="nav-link" href="login.html">Login</a>
+                        </li>
+                        <li class="nav-ul-item">
+                            <a class="nav-link nav-cta" href="register.html"
+                                >Join Now</a
+                            >
+                        </li>
+                    </ul>
+                </div>
+
+                <button
+                    class="hamburger"
+                    aria-label="Open menu"
+                    aria-expanded="false"
+                >
+                    <span class="hamburger-icon" aria-hidden="true"
+                        ><span></span><span></span><span></span
+                    ></span>
+                    <i
+                        class="fa-solid fa-bars fallback-icon"
+                        aria-hidden="true"
+                        style="display: none"
+                    ></i>
+                </button>
+            </nav>
+        </header>
+
+        <div class="overlay" aria-hidden="true"></div>
+        <!----------------------------------->
+        <!---------🔴Main Start🔴------------>
+        <main class="courses-main-part">
+            <section id="courses">
+                <div class="title-container">
+                    <h1 class="text-center section-title">Popular Courses</h1>
+                </div>
+                <div class="slides-container">
+                    <div class="swiper courses-slider">
+                        <div class="swiper-wrapper">
+                            <!-- Slide-start -->
+                            <div class="swiper-slide courses-slide">
+                                <div class="courses-slide-img">
+                                    <img
+                                        src="images/slide1.jpg"
+                                        alt="Cours"
+                                    />
+                                </div>
+                                <div class="courses-slide-content">
+                                    <h1 class="course-price">$20</h1>
+                                    <div class="courses-slide-content-bottom">
+                                        <h2 class="course-name">
+                                            Computer Sceince
+                                        </h2>
+                                        <h3 class="course-rating">
+                                            <span>4.3</span>
+                                            <div class="rating">
+                                                <ion-icon
+                                                    name="star"
+                                                ></ion-icon>
+                                                <ion-icon
+                                                    name="star"
+                                                ></ion-icon>
+                                                <ion-icon
+                                                    name="star"
+                                                ></ion-icon>
+                                                <ion-icon
+                                                    name="star"
+                                                ></ion-icon>
+                                                <ion-icon
+                                                    name="star"
+                                                ></ion-icon>
+                                            </div>
+                                        </h3>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Slide-end -->
+                            <!-- Slide-start -->
+                            <div class="swiper-slide courses-slide">
+                                <div class="courses-slide-img">
+                                    <img
+                                        src="images/slide2.jpeg"
+                                        alt="courses"
+                                    />
+                                </div>
+                                <div class="courses-slide-content">
+                                    <h1 class="course-price">$20</h1>
+                                    <div class="courses-slide-content-bottom">
+                                        <h2 class="course-name">
+                                            Information Tecnology
+                                        </h2>
+                                        <h3 class="course-rating">
+                                            <span>4.5</span>
+                                            <div class="rating">
+                                                <ion-icon
+                                                    name="star"
+                                                ></ion-icon>
+                                                <ion-icon
+                                                    name="star"
+                                                ></ion-icon>
+                                                <ion-icon
+                                                    name="star"
+                                                ></ion-icon>
+                                                <ion-icon
+                                                    name="star"
+                                                ></ion-icon>
+                                                <ion-icon
+                                                    name="star"
+                                                ></ion-icon>
+                                            </div>
+                                        </h3>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Slide-end -->
+                            <!-- Slide-start -->
+                            <div class="swiper-slide courses-slide">
+                                <div class="courses-slide-img">
+                                    <img
+                                        src="images/slide3.jpeg"
+                                        alt="courses"
+                                    />
+                                </div>
+                                <div class="courses-slide-content">
+                                    <h1 class="course-price">$40</h1>
+                                    <div class="courses-slide-content-bottom">
+                                        <h2 class="course-name">Networks</h2>
+                                        <h3 class="course-rating">
+                                            <span>4.1</span>
+                                            <div class="rating">
+                                                <ion-icon
+                                                    name="star"
+                                                ></ion-icon>
+                                                <ion-icon
+                                                    name="star"
+                                                ></ion-icon>
+                                                <ion-icon
+                                                    name="star"
+                                                ></ion-icon>
+                                                <ion-icon
+                                                    name="star"
+                                                ></ion-icon>
+                                                <ion-icon
+                                                    name="star"
+                                                ></ion-icon>
+                                            </div>
+                                        </h3>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Slide-end -->
+                            <!-- Slide-start -->
+                            <div class="swiper-slide courses-slide">
+                                <div class="courses-slide-img">
+                                    <img
+                                        src="images/slide4.jpeg"
+                                        alt="courses"
+                                    />
+                                </div>
+                                <div class="courses-slide-content">
+                                    <h1 class="course-price">$15</h1>
+                                    <div class="courses-slide-content-bottom">
+                                        <h2 class="course-name">
+                                            Information Security
+                                        </h2>
+                                        <h3 class="course-rating">
+                                            <span>4.4</span>
+                                            <div class="rating">
+                                                <ion-icon
+                                                    name="star"
+                                                ></ion-icon>
+                                                <ion-icon
+                                                    name="star"
+                                                ></ion-icon>
+                                                <ion-icon
+                                                    name="star"
+                                                ></ion-icon>
+                                                <ion-icon
+                                                    name="star"
+                                                ></ion-icon>
+                                                <ion-icon
+                                                    name="star"
+                                                ></ion-icon>
+                                            </div>
+                                        </h3>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Slide-end -->
+                            <!-- Slide-start -->
+                            <div class="swiper-slide courses-slide">
+                                <div class="courses-slide-img">
+                                    <img
+                                        src="images/slide5.jpg"
+                                        alt="courses"
+                                    />
+                                </div>
+                                <div class="courses-slide-content">
+                                    <h1 class="course-price">$15</h1>
+                                    <div class="courses-slide-content-bottom">
+                                        <h2 class="course-name">
+                                            Cyber Security
+                                        </h2>
+                                        <h3 class="course-rating">
+                                            <span>4.7</span>
+                                            <div class="rating">
+                                                <ion-icon
+                                                    name="star"
+                                                ></ion-icon>
+                                                <ion-icon
+                                                    name="star"
+                                                ></ion-icon>
+                                                <ion-icon
+                                                    name="star"
+                                                ></ion-icon>
+                                                <ion-icon
+                                                    name="star"
+                                                ></ion-icon>
+                                                <ion-icon
+                                                    name="star"
+                                                ></ion-icon>
+                                            </div>
+                                        </h3>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Slide-end -->
+                            <!-- Slide-start -->
+                            <div class="swiper-slide courses-slide">
+                                <div class="courses-slide-img">
+                                    <img
+                                        src="images/slide6.jpg"
+                                        alt="courses"
+                                    />
+                                </div>
+                                <div class="courses-slide-content">
+                                    <h1 class="course-price">$20</h1>
+                                    <div class="courses-slide-content-bottom">
+                                        <h2 class="course-name">
+                                            Data Analyses
+                                        </h2>
+                                        <h3 class="course-rating">
+                                            <span>4.5</span>
+                                            <div class="rating">
+                                                <ion-icon
+                                                    name="star"
+                                                ></ion-icon>
+                                                <ion-icon
+                                                    name="star"
+                                                ></ion-icon>
+                                                <ion-icon
+                                                    name="star"
+                                                ></ion-icon>
+                                                <ion-icon
+                                                    name="star"
+                                                ></ion-icon>
+                                                <ion-icon
+                                                    name="star"
+                                                ></ion-icon>
+                                            </div>
+                                        </h3>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Slide-end -->
+                            <!-- Slide-start -->
+                            <div class="swiper-slide courses-slide">
+                                <div class="courses-slide-img">
+                                    <img
+                                        src="images/slide7.jpg"
+                                        alt="courses"
+                                    />
+                                </div>
+                                <div class="courses-slide-content">
+                                    <h1 class="course-price">$8</h1>
+                                    <div class="courses-slide-content-bottom">
+                                        <h2 class="course-name">Web Design</h2>
+                                        <h3 class="course-rating">
+                                            <span>4.5</span>
+                                            <div class="rating">
+                                                <ion-icon
+                                                    name="star"
+                                                ></ion-icon>
+                                                <ion-icon
+                                                    name="star"
+                                                ></ion-icon>
+                                                <ion-icon
+                                                    name="star"
+                                                ></ion-icon>
+                                                <ion-icon
+                                                    name="star"
+                                                ></ion-icon>
+                                                <ion-icon
+                                                    name="star"
+                                                ></ion-icon>
+                                            </div>
+                                        </h3>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Slide-end -->
+                        </div>
+
+                        <div class="courses-slider-control">
+                            <div class="swiper-button-prev slider-arrow">
+                                <ion-icon name="arrow-back-outline"></ion-icon>
+                            </div>
+                            <div class="swiper-button-next slider-arrow">
+                                <ion-icon
+                                    name="arrow-forward-outline"
+                                ></ion-icon>
+                            </div>
+                            <div class="swiper-pagination"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="enrol-div">
+                    <a class="enrol" href="register.html">Enrol</a>
+                </div>
+            </section>
+            <!----------------------------------->
+            <!---------section2 start------------->
+            <!-- courses-table-enhanced-full.html -->
+            <!-- courses-table-enhanced.html -->
+            <section
+                id="courses-table"
+                class="ct-section"
+                aria-labelledby="ct-title"
+                lang="en"
+            >
+                <div class="ct-inner container">
+                    <header class="ct-header">
+                        <h2 id="ct-title" class="ct-title">Featured Courses</h2>
+                        <p class="ct-lead">
+                            Hand-picked learning paths — curated for practical
+                            skills and fast impact.
+                        </p>
+                    </header>
+
+                    <!-- Search control -->
+                    <div class="ct-search-wrap">
+                        <button
+                            id="ct-search-toggle"
+                            class="ct-search-toggle"
+                            aria-expanded="false"
+                            aria-controls="ct-search-input"
+                        >
+                            Search
+                        </button>
+                        <form
+                            id="ct-search-form"
+                            class="ct-search-form"
+                            role="search"
+                            aria-label="Search courses"
+                        >
+                            <input
+                                id="ct-search-input"
+                                class="ct-search-input"
+                                name="q"
+                                type="search"
+                                placeholder="Type to search courses..."
+                                aria-label="Search courses"
+                            />
+                        </form>
+                    </div>
+
+                    <div class="ct-panel">
+                        <table
+                            class="ct-table"
+                            role="table"
+                            aria-label="Featured courses overview"
+                        >
+                            <caption class="ct-caption">
+                                Quick overview of highlighted courses — click
+                                Enroll to learn more.
+                            </caption>
+                            <thead>
+                                <tr>
+                                    <th scope="col">Course</th>
+                                    <th scope="col">Level</th>
+                                    <th scope="col">Start Date</th>
+                                    <th scope="col">Format</th>
+                                    <th scope="col" class="ct-col-cta"></th>
+                                </tr>
+                            </thead>
+
+                            <tbody id="ct-tbody">
+                                <tr>
+                                    <td data-label="Course">
+                                        <strong
+                                            >Web Development Bootcamp</strong
+                                        >
+                                        <div class="ct-sub">
+                                            Full stack fundamentals + projects
+                                        </div>
+                                    </td>
+                                    <td data-label="Level">
+                                        Beginner → Intermediate
+                                    </td>
+                                    <td data-label="Start Date">Self-paced</td>
+                                    <td data-label="Format">Online</td>
+                                    <td data-label="" class="ct-cta-cell">
+                                        <a
+                                            class="ct-btn"
+                                            href="courses/web-dev.html"
+                                            >Enroll</a
+                                        >
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td data-label="Course">
+                                        <strong
+                                            >Data Structures &
+                                            Algorithms</strong
+                                        >
+                                        <div class="ct-sub">
+                                            Interview-ready algorithm toolkit
+                                        </div>
+                                    </td>
+                                    <td data-label="Level">
+                                        Intermediate → Advanced
+                                    </td>
+                                    <td data-label="Start Date">2025-11-01</td>
+                                    <td data-label="Format">Live (recorded)</td>
+                                    <td data-label="" class="ct-cta-cell">
+                                        <a
+                                            class="ct-btn ct-btn-outline"
+                                            href="courses/dsa.html"
+                                            >Details</a
+                                        >
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td data-label="Course">
+                                        <strong
+                                            >Machine Learning Practical</strong
+                                        >
+                                        <div class="ct-sub">
+                                            Hands-on ML with Python & projects
+                                        </div>
+                                    </td>
+                                    <td data-label="Level">Intermediate</td>
+                                    <td data-label="Start Date">2025-10-10</td>
+                                    <td data-label="Format">Hybrid</td>
+                                    <td data-label="" class="ct-cta-cell">
+                                        <a class="ct-btn" href="courses/ml.html"
+                                            >Enroll</a
+                                        >
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td data-label="Course">
+                                        <strong>UI/UX Design Mastery</strong>
+                                        <div class="ct-sub">
+                                            Design systems, research &
+                                            prototyping
+                                        </div>
+                                    </td>
+                                    <td data-label="Level">
+                                        Beginner → Intermediate
+                                    </td>
+                                    <td data-label="Start Date">2025-12-05</td>
+                                    <td data-label="Format">Online</td>
+                                    <td data-label="" class="ct-cta-cell">
+                                        <a
+                                            class="ct-btn ct-btn-outline"
+                                            href="courses/uiux.html"
+                                            >Details</a
+                                        >
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td data-label="Course">
+                                        <strong
+                                            >DevOps & Cloud Engineering</strong
+                                        >
+                                        <div class="ct-sub">
+                                            CI/CD, Docker, Kubernetes, AWS
+                                        </div>
+                                    </td>
+                                    <td data-label="Level">Advanced</td>
+                                    <td data-label="Start Date">Self-paced</td>
+                                    <td data-label="Format">Online</td>
+                                    <td data-label="" class="ct-cta-cell">
+                                        <a
+                                            class="ct-btn"
+                                            href="courses/devops.html"
+                                            >Enroll</a
+                                        >
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td data-label="Course">
+                                        <strong
+                                            >Career Prep & Interview
+                                            Skills</strong
+                                        >
+                                        <div class="ct-sub">
+                                            CV, LinkedIn, mock interviews
+                                        </div>
+                                    </td>
+                                    <td data-label="Level">All Levels</td>
+                                    <td data-label="Start Date">Rolling</td>
+                                    <td data-label="Format">Live sessions</td>
+                                    <td data-label="" class="ct-cta-cell">
+                                        <a
+                                            class="ct-btn ct-btn-ghost"
+                                            href="courses/career.html"
+                                            >Join</a
+                                        >
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <!-- /.ct-panel -->
+                </div>
+                <!-- /.ct-inner -->
+            </section>
+
+            <!---------section2 end------------->
+            <!----------------------------------->
+        </main>
+
+        <!---------🔴Footer Start🔴------------->
+        <footer class="footer" id="footer">
+            <div class="footer-container">
+                <!-- About Website -->
+                <div class="footer-about">
+                    <h3>About Our Website</h3>
+                    <p>
+                        We provide high-quality courses and resources to help
+                        students achieve their dreams and enhance their skills.
+                    </p>
+                </div>
+
+                <!-- Designer Info -->
+                <div class="footer-designer">
+                    <h3>About the Designer</h3>
+                    <p>
+                        Designed with ❤️ by [Ayham Al-Barah]. Passionate about
+                        web design and creating stunning user experiences.
+                    </p>
+                </div>
+
+                <!-- Social Icons -->
+                <div class="footer-social">
+                    <h3>Connect with us</h3>
+                    <div class="social-icons">
+                        <a href="#" aria-label="Facebook"
+                            ><i class="fab fa-facebook-f"></i
+                        ></a>
+                        <a href="#" aria-label="Twitter"
+                            ><i class="fab fa-twitter"></i
+                        ></a>
+                        <a href="#" aria-label="Instagram"
+                            ><i class="fab fa-instagram"></i
+                        ></a>
+                        <a href="#" aria-label="GitHub"
+                            ><i class="fab fa-github"></i
+                        ></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>
+                    &copy; 2025 <span class="fhm">Fhm</span
+                    ><span class="nah">nah</span> website. All rights reserved.
+                </p>
+            </div>
+        </footer>
+
+        <!-------🔴Footer end🔴------------->
+
+        <script
+            type="module"
+            src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"
+        ></script>
+        <script
+            nomodule
+            src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"
+        ></script>
+        <script src="https://unpkg.com/swiper@8/swiper-bundle.min.js"></script>
+        <script src="js/slides.js"></script>
+        <script src="js/headerScroll.js"></script>
+        <script src="js/courses-table.js"></script>
+    </body>
+</html>

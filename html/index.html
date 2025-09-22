@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width,initial-scale=1" />
+        <title>FhmNah</title>
+        <link rel="stylesheet" href="../css/pages.css" />
+        <link rel="stylesheet" href="../css/auth.css" />
+        <link rel="stylesheet" href="../css/style.css" />
+        <link
+            rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+            crossorigin="anonymous"
+            referrerpolicy="no-referrer"
+        />
+        <link
+            rel="shortcut icon"
+            href="../images/favicon.ico"
+            type="image/x-icon"
+        />
+    </head>
+
+    <body>
+        <header id="header">
+            <nav class="navbar" role="navigation" aria-label="Main navigation">
+                <div class="logo-div">
+                    <a class="nav-link" href="index.html">
+                        <img
+                            class="logo-image"
+                            src="../images/logo/images.png"
+                            height="40"
+                            alt="FhmNah Logo"
+                        />
+                        <span>Fhm</span>Nah
+                    </a>
+                </div>
+
+                <div class="ul-div" aria-hidden="true">
+                    <!--   <button class="close-menu" aria-label="Close menu"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button> -->
+                    <ul class="nav-ul">
+                        <li class="nav-ul-item">
+                            <a class="nav-link active" href="index.html"
+                                >Home</a
+                            >
+                        </li>
+                        <li class="nav-ul-item">
+                            <a class="nav-link" href="courses.html">Courses</a>
+                        </li>
+                        <li class="nav-ul-item">
+                            <a class="nav-link" href="about.html">About</a>
+                        </li>
+                        <li class="nav-ul-item">
+                            <a class="nav-link" href="contact.html">Contact</a>
+                        </li>
+                        <li class="nav-ul-item">
+                            <a class="nav-link" href="login.html">Login</a>
+                        </li>
+                        <li class="nav-ul-item">
+                            <a class="nav-link nav-cta" href="register.html"
+                                >Join Now</a
+                            >
+                        </li>
+                    </ul>
+                </div>
+
+                <button
+                    class="hamburger"
+                    aria-label="Open menu"
+                    aria-expanded="false"
+                >
+                    <span class="hamburger-icon" aria-hidden="true"
+                        ><span></span><span></span><span></span
+                    ></span>
+                    <i
+                        class="fa-solid fa-bars fallback-icon"
+                        aria-hidden="true"
+                        style="display: none"
+                    ></i>
+                </button>
+            </nav>
+        </header>
+
+        <div class="overlay" aria-hidden="true"></div>
+
+        <main class="page-main home">
+          <div class="main-top-part-div">
+           <div class="top-text-div">
+             <h1 class="top-text">Your Future Start From Here</h1>
+           </div>
+          <div class="image-3d-div">
+            <img class="image-3d" src="../images/book.png" alt="image" />
+          </div>
+          </div>
+          
+            <section class="hero">
+                <div class="hero-left">
+                    <h1>Master Computer Science — Start Today</h1>
+                    <p>
+                        Create your future: top courses, practical projects, and
+                        a supportive student community.
+                    </p>
+                    <div class="hero-ctas">
+                        <a class="btn primary" href="register.html"
+                            >Get Started — It's Free</a
+                        >
+                        <a class="btn" href="courses.html">Browse Courses</a>
+                    </div>
+
+                    <div class="features">
+                        <div class="feature">
+                            <i class="fa-solid fa-chalkboard-user fa-lg"></i>
+                            <div>
+                                <strong>Practical Learning</strong>
+                                <p>Projects and real-world exercises.</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <i class="fa-solid fa-code fa-lg"></i>
+                            <div>
+                                <strong>All CS Fields</strong>
+                                <p>Web, ML, Systems, DevOps and more.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-right">
+                    <div class="glass-card">
+                        <h3>Featured Course</h3>
+                        <h2>Intro to JavaScript</h2>
+                        <p class="muted">12 lessons • 3 hours • Beginner</p>
+                        <div class="card-actions">
+                            <a class="btn primary" href="course-detail.html"
+                                >Enroll</a
+                            >
+                            <a class="muted" href="courses.html">Learn more</a>
+                        </div>
+                    </div>
+
+                    <div class="stats">
+                        <div><strong>12K+</strong><span>Students</span></div>
+                        <div><strong>150+</strong><span>Courses</span></div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="mini-courses">
+                <h2>Popular Courses</h2>
+                <div class="courses-grid" id="homeCourses">
+                    <!-- injected by pages.js (same format as courses page) -->
+                </div>
+            </section>
+
+            <section class="testimonials">
+                <h2>What students say</h2>
+                <div class="test-grid">
+                    <blockquote>
+                        "FhmNah made complex topics simple — the projects helped
+                        me land an internship."
+                        <cite>— Aisha</cite>
+                    </blockquote>
+                    <blockquote>
+                        "Concise, practical, and beautifully presented."
+                        <cite>— Omar</cite>
+                    </blockquote>
+                </div>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <div class="container">
+                <p>&copy; 2025 FhmNah — Crafted for learners.</p>
+            </div>
+        </footer>
+
+        <script src="../js/headerScroll.js"></script>
+        <script src="../js/pages.js"></script>
+    </body>
+</html>

@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width,initial-scale=1" />
+        <title>Login — FhmNah</title>
+
+        <link rel="stylesheet" href="css/style.css" />
+        <link rel="stylesheet" href="css/auth.css" />
+
+        <link
+            rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+            crossorigin="anonymous"
+            referrerpolicy="no-referrer"
+        />
+
+        <link
+            rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+        />
+
+        <link
+            rel="shortcut icon"
+            href="images/logo.png"
+            type="image/x-icon"
+        />
+    </head>
+
+    <body>
+        <!--------🔴header start🔴------------->
+        <header id="header">
+            <nav class="navbar" role="navigation" aria-label="Main navigation">
+                <div class="logo-div">
+                    <a class="nav-link" href="index.html">
+                        <img
+                            class="logo-image"
+                            src="images/logo.png"
+                            height="40"
+                            alt="FhmNah Logo"
+                        />
+                        <span class="Fhm">Fhm</span><span class="Nah">Nah</span>
+                    </a>
+                </div>
+
+                <div class="ul-div" aria-hidden="true">
+                    <ul class="nav-ul">
+                        <li class="nav-ul-item">
+                            <a class="nav-link" href="index.html">Home</a>
+                        </li>
+                        <li class="nav-ul-item">
+                            <a class="nav-link" href="courses.html">Courses</a>
+                        </li>
+                        <li class="nav-ul-item">
+                            <a class="nav-link" href="#footer">About</a>
+                        </li>
+                        <li class="nav-ul-item">
+                            <a class="nav-link" href="contact.html">Contact</a>
+                        </li>
+                        <!-- server-side (or static) -->
+                        <li class="nav-ul-item">
+                            <a
+                                class="nav-link active"
+                                href="/index.html"
+                                aria-current="page"
+                                >Login</a
+                            >
+                        </li>
+
+                        <li class="nav-ul-item">
+                            <a class="nav-link nav-cta" href="register.html"
+                                >Join Now</a
+                            >
+                        </li>
+                    </ul>
+                </div>
+
+                <button
+                    class="hamburger"
+                    aria-label="Open menu"
+                    aria-expanded="false"
+                >
+                    <span class="hamburger-icon" aria-hidden="true"
+                        ><span></span><span></span><span></span
+                    ></span>
+                    <i
+                        class="fa-solid fa-bars fallback-icon"
+                        aria-hidden="true"
+                        style="display: none"
+                    ></i>
+                </button>
+            </nav>
+        </header>
+
+        <div class="overlay" aria-hidden="true"></div>
+        <!---------🔴Main Start🔴------------>
+
+        <main class="auth-page" id="auth-page" aria-live="polite">
+            <section
+                class="auth-card"
+                role="region"
+                aria-labelledby="auth-title"
+            >
+                <div class="auth-brand">
+                    <img
+                        src="images/logo.png"
+                        alt="logo"
+                        class="auth-logo"
+                    />
+                    <h1 id="auth-title">
+                        Welcome back to <span class="fhm">Fhm</span
+                        ><span class="nah">Nah</span>
+                    </h1>
+                    <p class="sub">
+                        You have been missed. Sign in to continue.
+                    </p>
+                </div>
+
+                <form id="loginForm" class="auth-form" novalidate>
+                    <div class="field">
+                        <label for="email">Email</label>
+                        <div class="input-group">
+                            <span class="input-icon"
+                                ><i class="fa-regular fa-envelope"></i
+                            ></span>
+                            <input
+                                id="email"
+                                name="email"
+                                type="email"
+                                inputmode="email"
+                                required
+                                autocomplete="email"
+                                placeholder="you@example.com"
+                            />
+                        </div>
+                        <p
+                            class="field-error"
+                            id="emailError"
+                            aria-live="assertive"
+                        ></p>
+                    </div>
+
+                    <div class="field">
+                        <label for="password">Password</label>
+                        <div class="input-group">
+                            <span class="input-icon"
+                                ><i class="fa-solid fa-lock"></i
+                            ></span>
+                            <input
+                                id="password"
+                                name="password"
+                                type="password"
+                                required
+                                autocomplete="current-password"
+                                placeholder="Enter your password"
+                            />
+                            <button
+                                type="button"
+                                class="btn-pass-toggle"
+                                aria-label="Show password"
+                            >
+                                <i class="fa-regular fa-eye"></i>
+                            </button>
+                        </div>
+                        <p
+                            class="field-error"
+                            id="passwordError"
+                            aria-live="assertive"
+                        ></p>
+                    </div>
+
+                    <div class="form-actions">
+                        <label class="remember">
+                            <input
+                                type="checkbox"
+                                id="remember"
+                                name="remember"
+                            />
+                            Remember me
+                        </label>
+                        <a class="forgot" href="forgot.html"
+                            >Forgot password?</a
+                        >
+                    </div>
+
+                    <button id="loginBtn" class="btn primary" type="submit">
+                        Sign in
+                    </button>
+
+                    <div class="divider"><span>or</span></div>
+
+                    <div class="socials">
+                        <button
+                            type="button"
+                            class="btn social google"
+                            aria-label="Sign in with Google"
+                        >
+                            <i class="fab fa-google"></i> Google
+                        </button>
+                        <button
+                            type="button"
+                            class="btn social github"
+                            aria-label="Sign in with GitHub"
+                        >
+                            <i class="fab fa-github"></i> GitHub
+                        </button>
+                    </div>
+
+                    <p class="small muted">
+                        Don't have an account?
+                        <a href="register.html">Create one</a>
+                    </p>
+                </form>
+            </section>
+        </main>
+        <!---------🔴Footer Start🔴------------->
+        <footer class="footer" id="footer">
+            <div class="footer-container">
+                <!-- About Website -->
+                <div class="footer-about">
+                    <h3>About Our Website</h3>
+                    <p>
+                        We provide high-quality courses and resources to help
+                        students achieve their dreams and enhance their skills.
+                    </p>
+                </div>
+
+                <!-- Designer Info -->
+                <div class="footer-designer">
+                    <h3>About the Designer</h3>
+                    <p>
+                        Designed with ❤️ by [Ayham Al-Barah]. Passionate about
+                        web design and creating stunning user experiences.
+                    </p>
+                </div>
+
+                <!-- Social Icons -->
+                <div class="footer-social">
+                    <h3>Connect with us</h3>
+                    <div class="social-icons">
+                        <a href="#" aria-label="Facebook"
+                            ><i class="fab fa-facebook-f"></i
+                        ></a>
+                        <a href="#" aria-label="Twitter"
+                            ><i class="fab fa-twitter"></i
+                        ></a>
+                        <a href="#" aria-label="Instagram"
+                            ><i class="fab fa-instagram"></i
+                        ></a>
+                        <a href="#" aria-label="GitHub"
+                            ><i class="fab fa-github"></i
+                        ></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>
+                    &copy; 2025 <span class="fhm">Fhm</span
+                    ><span class="nah">nah</span> website. All rights reserved.
+                </p>
+            </div>
+        </footer>
+
+        <!-------🔴Footer end🔴------------->
+
+        <script src="js/headerScroll.js"></script>
+        <script src="js/authValidation.js"></script>
+    </body>
+</html>

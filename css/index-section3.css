@@ -1,0 +1,155 @@
+/* ===================== Testimonials (fancy scroll-triggered) ===================== */
+/* Requires: your :root variables (--primary-1, --primary-2, --accent, --light-color, --muted, --shadow) */
+:root {
+    --primary-1: #0f172a;
+    --primary-2: #1e3a8a;
+    --accent: #ffb86b;
+    --accent-dark: #e6a64a;
+    --muted: #6b7280;
+    --text-color: #0b1220;
+    --light-color: #ffffff;
+    --bg-dark: #0b1220;
+    --shadow: 0 10px 40px rgba(2, 6, 23, 0.42);
+    --glass: rgba(255, 255, 255, 0.04);
+}
+
+/* testimonials.css */
+
+.testimonials-section {
+    padding: 80px 20px;
+
+    color: var(--light-color);
+    font-family:
+        "Jost",
+        system-ui,
+        -apple-system,
+        "Segoe UI",
+        Roboto,
+        Arial;
+}
+
+.testimonials-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.testimonials-title {
+    font-size: 2.8rem;
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+
+.testimonials-subtitle {
+    font-size: 1.15rem;
+    margin-bottom: 40px;
+    color: rgba(255, 255, 255, 0.85);
+}
+
+.testimonials-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    align-items: stretch;
+}
+
+.testimonial-card {
+    background: linear-gradient(
+        180deg,
+        rgba(255, 255, 255, 0.04),
+        rgba(255, 255, 255, 0.02)
+    );
+    border-radius: 16px;
+    padding: 30px 20px;
+    box-shadow: 0 8px 30px rgba(2, 6, 23, 0.4);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition:
+        transform 0.4s cubic-bezier(0.2, 0.9, 0.25, 1),
+        box-shadow 0.4s ease;
+}
+
+.testimonial-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 60px rgba(2, 6, 23, 0.6);
+}
+
+.testimonial-photo {
+    width: 80px;
+    height: 80px;
+    margin: 0 auto 20px;
+    border-radius: 50%;
+    overflow: hidden;
+    flex-shrink: 0;
+    border: 3px solid var(--accent);
+    transition: transform 0.4s ease;
+}
+
+.testimonial-card:hover .testimonial-photo {
+    transform: scale(1.1);
+}
+
+.testimonial-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.testimonial-text {
+    font-size: 1rem;
+    line-height: 1.5;
+    color: rgba(255, 255, 255, 0.9);
+    margin-bottom: 24px;
+    flex-grow: 1; /* so text takes available space */
+}
+
+.testimonial-info {
+    text-align: center;
+}
+
+.student-name {
+    font-size: 1.15rem;
+    font-weight: 700;
+    margin-bottom: 4px;
+}
+
+.student-course {
+    font-size: 0.95rem;
+    color: var(--muted);
+}
+
+/* Responsive tweaks */
+@media (max-width: 900px) {
+    .testimonials-title {
+        font-size: 2.2rem;
+    }
+    .testimonials-subtitle {
+        font-size: 1rem;
+        margin-bottom: 30px;
+    }
+    .testimonial-card {
+        padding: 25px 15px;
+    }
+    .testimonial-text {
+        font-size: 0.95rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .testimonial-photo {
+        width: 60px;
+        height: 60px;
+        margin-bottom: 16px;
+    }
+    .testimonial-title {
+        font-size: 2rem;
+    }
+    .student-name {
+        font-size: 1rem;
+    }
+}
+
+section {
+    z-index: 1000;
+}

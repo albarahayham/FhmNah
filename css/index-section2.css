@@ -1,0 +1,192 @@
+/* offer Section   index.Section2*/
+
+:root {
+    --primary-1: #0f172a;
+    --primary-2: #1e3a8a;
+    --accent: #ffb86b;
+    --accent-dark: #e6a64a;
+    --muted: #6b7280;
+    --text-color: #0b1220;
+    --light-color: #ffffff;
+    --bg-dark: #0b1220;
+    --shadow: 0 8px 30px rgba(2, 6, 23, 0.6);
+    --transition: all 0.4s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+/* Section base */
+.lux-cards-section {
+    padding: 48px 0;
+    background: radial-gradient(
+        circle at 81% -23%,
+        rgba(255, 184, 107, 0.15) 0%,
+        transparent 35%
+    );
+    color: var(--light-color);
+    font-family:
+        "Open Sans",
+        system-ui,
+        -apple-system,
+        "Segoe UI",
+        Roboto,
+        Arial,
+        sans-serif;
+}
+
+/* Container */
+.lux-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Heading */
+.lux-heading {
+    font-size: 28px;
+    font-weight: 800;
+    text-align: center;
+    margin-bottom: 28px;
+    color: var(--light-color);
+    letter-spacing: 0.3px;
+}
+
+/* Grid: responsive (1 / 2 / 3 columns) */
+.lux-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    align-items: stretch;
+}
+
+/* Card core style (static) */
+.lux-card {
+    display: flex;
+    flex-direction: column;
+    background: linear-gradient(
+        180deg,
+        rgba(255, 255, 255, 0.02),
+        rgba(255, 255, 255, 0.01)
+    );
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 18px 50px rgba(2, 6, 23, 0.45); /* deep luxurious shadow */
+    border: 1px solid rgba(255, 255, 255, 0.03); /* subtle bright edge */
+    min-height: 260px;
+    position: relative; /* needed for stripe positioning */
+}
+
+/* Decorative left accent stripe */
+.lux-card::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 6px;
+}
+
+/* Media (image) */
+.lux-media {
+    width: 100%;
+    aspect-ratio: 16/9;
+    display: block;
+    overflow: hidden;
+}
+.lux-media img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    vertical-align: middle;
+}
+
+/* Body content; add left padding to avoid stripe overlap */
+.lux-body {
+    padding: 18px;
+    padding-left: 24px; /* leave space from the stripe */
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+.lux-title {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--light-color);
+}
+.lux-desc {
+    margin: 0;
+    font-size: 14px;
+    color: var(--muted);
+    line-height: 1.5;
+    flex: 1;
+}
+
+/* Focus accessibility */
+.lux-card:focus {
+    outline: none;
+}
+.lux-card:focus-visible {
+    outline: 4px solid rgba(255, 184, 107, 0.12);
+    outline-offset: 6px;
+    background: linear-gradient(
+        180deg,
+        rgba(255, 255, 255, 0.025),
+        rgba(255, 255, 255, 0.015)
+    );
+}
+
+/* Larger typography on wider screens */
+@media (min-width: 560px) {
+    .lux-heading {
+        font-size: 32px;
+    }
+    .lux-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 22px;
+    }
+    .lux-card {
+        min-height: 300px;
+        border-radius: 18px;
+    }
+}
+
+/* Desktop 3 columns */
+@media (min-width: 980px) {
+    .lux-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 28px;
+    }
+    .lux-heading {
+        font-size: 36px;
+    }
+}
+
+/* Print-friendly: remove shadows and heavy backgrounds */
+@media print {
+    .lux-card {
+        box-shadow: none;
+        background: #fff;
+        color: #000;
+        border-color: #ddd;
+    }
+    .lux-media {
+        background: #eee;
+    }
+}
+
+/* Optional subtle hover accent (no transition) */
+.lux-card:hover .lux-title {
+    color: var(--accent);
+}
+.lux-card:hover {
+    background: linear-gradient(
+        180deg,
+        rgba(255, 255, 255, 0.025),
+        rgba(255, 255, 255, 0.02)
+    );
+}
+
+/* Ensure images don't break layout when not available */
+.lux-media img[alt=""] {
+    display: none;
+}

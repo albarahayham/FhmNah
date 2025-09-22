@@ -1,0 +1,39 @@
+/* Responsive Design */
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 2rem;
+    }
+    
+    .hero {
+        text-align: center;
+        padding: 60px 0;
+    }
+    
+    .features .card {
+        margin-bottom: 20px;
+    }
+    
+    .navbar-nav {
+        text-align: center;
+    }
+    
+    .hero .btn {
+        display: block;
+        margin: 10px auto;
+        width: 80%;
+    }
+}
+
+@media (max-width: 576px) {
+    .hero h1 {
+        font-size: 1.8rem;
+    }
+    
+    .hero p {
+        font-size: 1rem;
+    }
+    
+    .features .card-body {
+        padding: 1.5rem;
+    }
+}

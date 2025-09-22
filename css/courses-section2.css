@@ -1,0 +1,365 @@
+/* courses-table.css — clear typography + search animation + responsive cards */
+
+/* ---------- theme fallbacks ---------- */
+:root {
+    --primary-1: #0f172a;
+    --primary-2: #1e3a8a;
+    --accent: #ffb86b;
+    --accent-dark: #e6a64a;
+    --muted: #6b7280;
+    --text-color: #0b1220;
+    --light-color: #ffffff;
+    --bg-dark: #0b1220;
+    --shadow: 0 10px 40px rgba(2, 6, 23, 0.42);
+    --glass: rgba(255, 255, 255, 0.04);
+}
+
+/* ---------- base layout ---------- */
+.ct-section {
+    padding: 56px 0;
+    color: var(--light-color);
+    background: linear-gradient(180deg, var(--primary-1), var(--primary-2));
+    font-family:
+        "Jost",
+        system-ui,
+        -apple-system,
+        "Segoe UI",
+        Roboto,
+        Arial;
+}
+.ct-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+.ct-header {
+    text-align: left;
+    margin-bottom: 12px;
+}
+.ct-title {
+    font-weight: 800;
+    font-size: 28px;
+    margin: 0 0 6px;
+    color: var(--light-color);
+}
+.ct-lead {
+    margin: 0;
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 0.98rem;
+}
+
+/* ---------- search control (fancy animated) ---------- */
+.ct-search-wrap {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 10px;
+    margin-bottom: 12px;
+}
+
+/* the toggle word (acts like a button) */
+.ct-search-toggle {
+    background: transparent;
+    color: var(--light-color);
+    border: none;
+    font-family: "Jost", "Poppins", sans-serif;
+    font-weight: 700;
+    padding: 8px 12px;
+    border-radius: 10px;
+    cursor: pointer;
+    position: relative;
+    z-index: 3;
+    transition:
+        color 0.22s ease,
+        transform 0.22s cubic-bezier(0.2, 0.9, 0.2, 1);
+    letter-spacing: -0.01em;
+}
+.ct-search-toggle:focus-visible {
+    outline: 3px solid rgba(255, 184, 107, 0.12);
+    outline-offset: 4px;
+}
+
+/* form that contains the input; positioned next to the toggle and can expand/collapse */
+.ct-search-form {
+    --collapsed-w: 0px;
+    --expanded-w: 420px;
+    position: relative;
+    overflow: visible;
+    transition:
+        width 480ms cubic-bezier(0.2, 0.9, 0.25, 1),
+        padding 480ms cubic-bezier(0.2, 0.9, 0.25, 1);
+    width: var(--collapsed-w);
+    padding-right: 0;
+    display: inline-block;
+}
+
+/* the input itself */
+.ct-search-input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px 14px;
+    border-radius: 999px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    background: rgba(255, 255, 255, 0.03);
+    color: var(--light-color);
+    font-family: inherit;
+    font-size: 0.95rem;
+    outline: none;
+    transition:
+        box-shadow 0.22s ease,
+        transform 0.18s ease;
+    opacity: 0;
+    transform: translateX(12px) scaleX(0.98);
+}
+
+/* visible when expanded (we toggle a class on wrapper to control) */
+.ct-search-wrap.open .ct-search-form {
+    width: var(--expanded-w);
+    padding-right: 8px;
+}
+.ct-search-wrap.open .ct-search-input {
+    opacity: 1;
+    transform: translateX(0) scaleX(1);
+    box-shadow: 0 10px 36px rgba(2, 6, 23, 0.28);
+}
+
+/* dramatic "epic" entrance animation when opening (subtle) */
+@keyframes ct-pop {
+    0% {
+        transform: translateY(12px) scale(0.98);
+        opacity: 0;
+        filter: blur(6px);
+    }
+    60% {
+        transform: translateY(-6px) scale(1.02);
+        opacity: 1;
+        filter: blur(0);
+    }
+    100% {
+        transform: translateY(0) scale(1);
+        opacity: 1;
+    }
+}
+.ct-search-wrap.open .ct-search-input {
+    animation: ct-pop 420ms cubic-bezier(0.2, 0.9, 0.25, 1);
+}
+
+/* on small screens reduce width */
+@media (max-width: 720px) {
+    .ct-search-wrap.open .ct-search-form {
+        width: 72vw;
+    }
+}
+
+/* ---------- panel / table styles ---------- */
+.ct-panel {
+    margin-top: 12px;
+    background: linear-gradient(
+        180deg,
+        rgba(255, 255, 255, 0.02),
+        rgba(255, 255, 255, 0.01)
+    );
+    border-radius: 14px;
+    padding: 14px;
+    box-shadow: var(--shadow);
+    border: 1px solid rgba(255, 255, 255, 0.03);
+    overflow: hidden;
+}
+
+/* table base */
+.ct-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 640px;
+}
+.ct-caption {
+    caption-side: top;
+    text-align: left;
+    font-size: 0.95rem;
+    color: rgba(255, 255, 255, 0.85);
+    margin-bottom: 8px;
+}
+
+/* header row */
+.ct-table thead th {
+    text-align: left;
+    padding: 12px 14px;
+    font-weight: 700;
+    font-family: "Jost", "Poppins", sans-serif;
+    font-size: 0.95rem;
+    color: rgba(255, 255, 255, 0.95);
+    background: linear-gradient(
+        90deg,
+        rgba(255, 255, 255, 0.02),
+        rgba(255, 255, 255, 0.01)
+    );
+    border-bottom: 1px solid rgba(255, 255, 255, 0.03);
+}
+
+/* small CTA column width */
+.ct-col-cta {
+    width: 120px;
+    text-align: right;
+}
+
+/* rows */
+.ct-table tbody tr {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.03);
+}
+.ct-table tbody tr:last-child {
+    border-bottom: none;
+}
+
+/* cells */
+.ct-table td {
+    padding: 12px;
+    vertical-align: middle;
+    color: rgba(255, 255, 255, 0.92);
+    font-size: 0.95rem;
+    font-weight: 500;
+}
+
+/* course subtitle inside first cell */
+.ct-sub {
+    display: block;
+    margin-top: 6px;
+    color: rgba(255, 255, 255, 0.75);
+    font-size: 0.88rem;
+    font-weight: 400;
+}
+
+/* CTA styles */
+.ct-btn {
+    display: inline-block;
+    padding: 9px 12px;
+    border-radius: 999px;
+    background: var(--accent);
+    color: var(--primary-1);
+    font-weight: 700;
+    text-decoration: none;
+    box-shadow: 0 6px 20px rgba(255, 184, 107, 0.1);
+}
+.ct-btn:hover,
+.ct-btn:focus {
+    transform: translateY(-3px);
+}
+
+/* outline / subtle variants */
+.ct-btn-outline {
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    color: var(--light-color);
+    padding: 9px 12px;
+}
+.ct-btn-ghost {
+    background: transparent;
+    color: rgba(255, 255, 255, 0.9);
+    border: none;
+    padding: 9px 12px;
+}
+
+/* hover row effect for desktop */
+.ct-table tbody tr:hover td {
+    background: linear-gradient(
+        90deg,
+        rgba(255, 255, 255, 0.004),
+        rgba(255, 255, 255, 0.006)
+    );
+}
+
+/* keyboard focus */
+.ct-table tbody tr:focus-within td {
+    outline: 3px solid rgba(255, 184, 107, 0.08);
+    outline-offset: -3px;
+}
+
+/* =====================
+   RESPONSIVE: transform rows to stacked cards on mobile
+   ===================== */
+@media (max-width: 900px) {
+    .ct-panel {
+        padding: 12px;
+    }
+    .ct-table {
+        min-width: 100%;
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+    .ct-table thead {
+        display: none;
+    }
+    .ct-table tbody,
+    .ct-table tr,
+    .ct-table td {
+        display: block;
+        width: 100%;
+    }
+    .ct-table tr {
+        margin-bottom: 14px;
+        border-radius: 12px;
+        background: linear-gradient(
+            180deg,
+            rgba(255, 255, 255, 0.015),
+            rgba(255, 255, 255, 0.01)
+        );
+        padding: 12px;
+        box-shadow: 0 8px 30px rgba(2, 6, 23, 0.16);
+    }
+
+    .ct-table td {
+        padding: 10px;
+        border: none;
+        position: relative;
+    }
+    .ct-table td::before {
+        content: attr(data-label);
+        display: block;
+        font-weight: 700;
+        color: rgba(255, 255, 255, 0.85);
+        font-size: 0.85rem;
+        margin-bottom: 6px;
+    }
+
+    .ct-sub {
+        color: rgba(255, 255, 255, 0.75);
+    }
+
+    .ct-cta-cell {
+        text-align: left;
+        padding-top: 8px;
+    }
+    .ct-btn,
+    .ct-btn-outline,
+    .ct-btn-ghost {
+        width: 100%;
+        display: inline-block;
+        text-align: center;
+        box-sizing: border-box;
+    }
+}
+
+/* print-friendly */
+@media print {
+    .ct-panel {
+        box-shadow: none;
+        border: none;
+        background: transparent;
+        color: #000;
+    }
+    .ct-table thead th,
+    .ct-table td {
+        color: #000;
+        background: transparent;
+    }
+}
+
+/* small reduced-motion respect */
+@media (prefers-reduced-motion: reduce) {
+    .ct-search-form,
+    .ct-search-input,
+    .ct-search-toggle {
+        transition: none !important;
+        animation: none !important;
+    }
+}

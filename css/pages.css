@@ -1,0 +1,130 @@
+/* pages.css - styles for pages (courses, about, contact, dashboard) */
+.page-main {
+    padding: 4rem 1.2rem 6rem;
+    max-width: 1200px;
+    margin: 0 auto;
+    color: var(--light-color);
+}
+.hero {
+    display: grid;
+    grid-template-columns: 1fr 420px;
+    gap: 1.6rem;
+    align-items: start;
+    margin-bottom: 2rem;
+}
+.hero-left h1 {
+    font-size: 2.2rem;
+    margin-bottom: 0.6rem;
+}
+.hero-left p {
+    color: rgba(255, 255, 255, 0.85);
+    margin-bottom: 1rem;
+}
+.hero-ctas {
+    display: flex;
+    gap: 0.6rem;
+    margin-bottom: 1rem;
+    flex-wrap: wrap;
+}
+.glass-card {
+    background: linear-gradient(
+        180deg,
+        rgba(255, 255, 255, 0.02),
+        rgba(255, 255, 255, 0.01)
+    );
+    padding: 1rem;
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.03);
+}
+.stats {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+.stats div {
+    background: rgba(255, 255, 255, 0.02);
+    padding: 0.6rem 0.8rem;
+    border-radius: 10px;
+    text-align: center;
+}
+.features {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+.feature {
+    display: flex;
+    gap: 0.6rem;
+    align-items: flex-start;
+    color: rgba(255, 255, 255, 0.9);
+}
+.feature p {
+    margin: 0;
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 0.95rem;
+}
+.mini-courses {
+    margin-top: 2rem;
+}
+.courses-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 1.2rem;
+    margin-top: 1rem;
+}
+.course-card {
+    background: linear-gradient(
+        180deg,
+        rgba(255, 255, 255, 0.02),
+        rgba(0, 0, 0, 0.06)
+    );
+    padding: 1rem;
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.03);
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4);
+}
+.course-thumb {
+    height: 120px;
+    border-radius: 8px;
+    background: linear-gradient(135deg, #1e3a8a, #0f172a);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-weight: 700;
+    margin-bottom: 0.8rem;
+}
+.testimonials {
+    margin-top: 2rem;
+}
+.test-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1rem;
+}
+.test-grid blockquote {
+    background: rgba(255, 255, 255, 0.02);
+    padding: 1rem;
+    border-radius: 8px;
+    font-style: italic;
+    color: rgba(255, 255, 255, 0.9);
+}
+.test-grid cite {
+    display: block;
+    margin-top: 0.8rem;
+    font-weight: 700;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+/* small screens */
+@media (max-width: 920px) {
+    .hero {
+        grid-template-columns: 1fr;
+    }
+    .hero-right {
+        order: -1;
+    }
+    .courses-grid {
+        grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    }
+}
